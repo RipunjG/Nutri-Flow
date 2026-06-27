@@ -1,0 +1,91 @@
+NUTRIENT_KEYS: list[str] = [
+    "Target Calories (kcal)",
+    "Protein (g)",
+    "Fats (g)",
+    "Carbohydrates (g)",
+    "Fiber (g)",
+    "Water (Liters)",
+    "Vitamin A (mcg)",
+    "Vitamin C (mg)",
+    "Vitamin D (mcg)",
+    "Vitamin E (mg)",
+    "Vitamin K (mcg)",
+    "B1 Thiamin (mg)",
+    "B2 Riboflavin (mg)",
+    "B3 Niacin (mg)",
+    "B5 Pantothenic Acid (mg)",
+    "B6 (mg)",
+    "B7 Biotin (mcg)",
+    "B9 Folate (mcg)",
+    "B12 (mcg)",
+    "Calcium (mg)",
+    "Iron (mg)",
+    "Magnesium (mg)",
+    "Phosphorus (mg)",
+    "Potassium (mg)",
+    "Sodium (mg)",
+    "Zinc (mg)",
+    "Copper (mcg)",
+    "Manganese (mg)",
+    "Selenium (mcg)",
+    "Iodine (mcg)",
+    "Fluoride (mg)",
+    "Chromium (mcg)",
+    "Molybdenum (mcg)",
+]
+
+NUTRIENT_UNITS: dict[str, str] = {
+    "Target Calories (kcal)": "kcal",
+    "Protein (g)": "g",
+    "Fats (g)": "g",
+    "Carbohydrates (g)": "g",
+    "Fiber (g)": "g",
+    "Water (Liters)": "L",
+    "Vitamin A (mcg)": "mcg",
+    "Vitamin C (mg)": "mg",
+    "Vitamin D (mcg)": "mcg",
+    "Vitamin E (mg)": "mg",
+    "Vitamin K (mcg)": "mcg",
+    "B1 Thiamin (mg)": "mg",
+    "B2 Riboflavin (mg)": "mg",
+    "B3 Niacin (mg)": "mg",
+    "B5 Pantothenic Acid (mg)": "mg",
+    "B6 (mg)": "mg",
+    "B7 Biotin (mcg)": "mcg",
+    "B9 Folate (mcg)": "mcg",
+    "B12 (mcg)": "mcg",
+    "Calcium (mg)": "mg",
+    "Iron (mg)": "mg",
+    "Magnesium (mg)": "mg",
+    "Phosphorus (mg)": "mg",
+    "Potassium (mg)": "mg",
+    "Sodium (mg)": "mg",
+    "Zinc (mg)": "mg",
+    "Copper (mcg)": "mcg",
+    "Manganese (mg)": "mg",
+    "Selenium (mcg)": "mcg",
+    "Iodine (mcg)": "mcg",
+    "Fluoride (mg)": "mg",
+    "Chromium (mcg)": "mcg",
+    "Molybdenum (mcg)": "mcg",
+}
+
+SODIUM_KEY = "Sodium (mg)"
+SODIUM_LIMIT = 2300.0
+
+# Nutrients penalized as soon as actual exceeds the personalized daily target.
+TARGET_IS_UPPER_BOUND: frozenset = frozenset({
+    "Target Calories (kcal)",
+    "Fats (g)",
+    "Carbohydrates (g)",
+})
+
+# Nutrients with an absolute Tolerable Upper Intake Level (UL) from USDA DRI.
+# Scoring stays at 100 between the RDA target and the UL, then drops above the UL.
+NUTRIENT_UPPER_LIMITS: dict[str, float] = {
+    "Vitamin A (mcg)": 3000.0,
+    "Vitamin D (mcg)":  100.0,
+    "Iron (mg)":         45.0,
+    "Zinc (mg)":         40.0,
+    "Selenium (mcg)":   400.0,
+}

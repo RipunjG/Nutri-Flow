@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-27T00:00:00.000Z",
+  "title": "Design System: Nutri Flow",
+  "extensions": {
+    "colorMeta": {
+      "accent": {
+        "role": "primary",
+        "displayName": "Calibrated Emerald",
+        "canonical": "oklch(71% 0.18 163)",
+        "tonalRamp": ["#030d08", "#041a0f", "#063020", "#07502e", "#089970", "#0ABF8A", "#23D9A5", "#96F0D5"]
+      },
+      "accent-light": {
+        "role": "primary",
+        "displayName": "Emerald Highlight",
+        "canonical": "oklch(80% 0.16 163)",
+        "tonalRamp": ["#030d08", "#041a0f", "#063020", "#07502e", "#089970", "#0ABF8A", "#23D9A5", "#96F0D5"]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Emerald Shadow",
+        "canonical": "oklch(60% 0.17 163)",
+        "tonalRamp": ["#030d08", "#041a0f", "#063020", "#07502e", "#089970", "#0ABF8A", "#23D9A5", "#96F0D5"]
+      },
+      "amber-ui": {
+        "role": "secondary",
+        "displayName": "Amber Gauge",
+        "canonical": "oklch(67% 0.175 52)",
+        "tonalRamp": ["#1a0b02", "#352007", "#50360c", "#6b4d12", "#8f6820", "#b98233", "#E8943A", "#f5bd85"]
+      },
+      "score-excellent": {
+        "role": "tertiary",
+        "displayName": "Vital Green",
+        "canonical": "oklch(72% 0.20 145)",
+        "tonalRamp": ["#031208", "#062010", "#083018", "#0a4826", "#0d6535", "#16a34a", "#22C55E", "#86efac"]
+      },
+      "score-good": {
+        "role": "tertiary",
+        "displayName": "Progress Lime",
+        "canonical": "oklch(78% 0.22 125)",
+        "tonalRamp": ["#0c1302", "#172205", "#253808", "#365210", "#4f7014", "#6ea01e", "#84CC16", "#bef264"]
+      },
+      "score-fair": {
+        "role": "tertiary",
+        "displayName": "Fair Amber",
+        "canonical": "oklch(74% 0.17 70)",
+        "tonalRamp": ["#1a1000", "#352200", "#503600", "#6b4d00", "#8c6b00", "#b88b00", "#F59E0B", "#fde68a"]
+      },
+      "score-deficit": {
+        "role": "tertiary",
+        "displayName": "Deficit Red",
+        "canonical": "oklch(63% 0.24 25)",
+        "tonalRamp": ["#1a0404", "#360606", "#55080a", "#730c0e", "#9b1114", "#dc2626", "#EF4444", "#fca5a5"]
+      },
+      "bg-base": {
+        "role": "neutral",
+        "displayName": "Instrument Black",
+        "canonical": "oklch(10% 0.004 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#1C1C21", "#27272b", "#3f3f46", "#71717a", "#d4d4d8"]
+      },
+      "bg-card": {
+        "role": "neutral",
+        "displayName": "Panel Surface",
+        "canonical": "oklch(12% 0.006 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#1C1C21", "#27272b", "#3f3f46", "#71717a", "#d4d4d8"]
+      },
+      "bg-elevated": {
+        "role": "neutral",
+        "displayName": "Elevated Layer",
+        "canonical": "oklch(16% 0.008 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#1C1C21", "#27272b", "#3f3f46", "#71717a", "#d4d4d8"]
+      },
+      "text-primary": {
+        "role": "neutral",
+        "displayName": "Primary Ink",
+        "canonical": "oklch(98% 0.002 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#27272b", "#52525B", "#A1A1AA", "#d4d4d8", "#FAFAFA"]
+      },
+      "text-secondary": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "oklch(68% 0.006 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#27272b", "#52525B", "#A1A1AA", "#d4d4d8", "#FAFAFA"]
+      },
+      "text-muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "oklch(42% 0.010 264)",
+        "tonalRamp": ["#060607", "#0C0C0E", "#131316", "#27272b", "#52525B", "#A1A1AA", "#d4d4d8", "#FAFAFA"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero greetings and ScoreGauge number only. Instrument Serif italic." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings within pages (Macros, Today's Meals)." },
+      "title": { "displayName": "Title", "purpose": "Card titles, nutrient names, meal names. Workhorse heading tier." },
+      "body": { "displayName": "Body", "purpose": "Descriptive copy, AI suggestion text. Max 65ch." },
+      "label": { "displayName": "Label", "purpose": "Eyebrow text, status badges, nav labels. Uppercase only." },
+      "mono": { "displayName": "Mono", "purpose": "All nutrient values, scores, percentages, timestamps." }
+    },
+    "shadows": [
+      { "name": "ambient-sm", "value": "0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.5)", "purpose": "Cards and panels at rest. Applied by default to .card and .glass surfaces." },
+      { "name": "ambient-md", "value": "0 4px 16px rgba(0,0,0,0.5)", "purpose": "Hover state elevation. Not applied at rest." },
+      { "name": "ambient-lg", "value": "0 10px 40px rgba(0,0,0,0.6)", "purpose": "Reserved for modals and deep focus states. Use sparingly." },
+      { "name": "accent-glow", "value": "0 8px 32px rgba(10,191,138,0.22)", "purpose": "Signature shadow. Primary buttons and floating nav CTA only. Requires accent background to be present." },
+      { "name": "accent-glow-strong", "value": "0 12px 40px rgba(10,191,138,0.30)", "purpose": "Hover amplification of accent-glow. Only on elements already using accent-glow at rest." }
+    ],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Primary ease for button transforms, hover transitions. Fast out with long tail." },
+      { "name": "ease-entrance", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "GSAP and CSS entrance animations — card stagger, letter drop. Elastic-free spring feel." },
+      { "name": "ease-card-return", "value": "cubic-bezier(0.23, 1, 0.32, 1)", "purpose": "TiltCard perspective return-to-rest. Longer duration (550ms)." },
+      { "name": "ease-ui", "value": "ease", "purpose": "Color and opacity transitions on standard UI elements. 150-200ms." },
+      { "name": "duration-fast", "value": "150ms", "purpose": "Button state changes, color transitions." },
+      { "name": "duration-standard", "value": "200ms", "purpose": "Border color, background, hover transitions." },
+      { "name": "duration-entrance", "value": "500ms", "purpose": "Card stagger entrances, page fade-in." },
+      { "name": "duration-data", "value": "1600ms", "purpose": "GSAP score counter and arc draw. power3.out easing." },
+      { "name": "stagger-interval", "value": "80ms", "purpose": "Delay between successive items in entrance stagger sequences (macro cards, meal rows)." }
+    ],
+    "breakpoints": [
+      { "name": "page-max", "value": "560px", "purpose": "Maximum content width for all page wrappers. Centered on larger screens." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action trigger. Used for 'Save', 'Log Meal', 'Confirm'. Carries accent glow at rest.",
+      "html": "<button class=\"ds-btn-primary\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 16 16\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M8 3v10M3 8h10\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>Log Meal</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: #0ABF8A; color: #fff; border: none; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 600; font-size: 14px; border-radius: 12px; padding: 13px 20px; box-shadow: 0 8px 32px rgba(10,191,138,0.22); transition: background 0.15s ease, transform 0.15s cubic-bezier(0.22,1,0.36,1), box-shadow 0.15s cubic-bezier(0.22,1,0.36,1); position: relative; overflow: hidden; } .ds-btn-primary:hover { background: #23D9A5; transform: translateY(-1px); box-shadow: 0 12px 40px rgba(10,191,138,0.30); } .ds-btn-primary:active { transform: scale(0.97); } .ds-btn-primary:disabled { opacity: 0.45; pointer-events: none; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary action. 'Edit', 'Cancel', 'View History'. No glow — non-committal.",
+      "html": "<button class=\"ds-btn-ghost\">Edit Target</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: 7px; background: #131316; color: #A1A1AA; border: 1px solid rgba(255,255,255,0.09); font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-weight: 500; font-size: 14px; border-radius: 12px; padding: 13px 20px; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease; } .ds-btn-ghost:hover { background: #1C1C21; border-color: rgba(255,255,255,0.18); color: #FAFAFA; } .ds-btn-ghost:active { transform: scale(0.97); }"
+    },
+    {
+      "name": "Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Standard data container. Used for macro cards, meal list items, section panels.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-card__eyebrow\">Today's Score</p><p class=\"ds-card__value\">82</p><p class=\"ds-card__sub\">Good — Keep it up</p></div>",
+      "css": ".ds-card { background: #131316; border: 1px solid rgba(255,255,255,0.09); border-radius: 16px; padding: 24px; box-shadow: 0 1px 3px rgba(0,0,0,0.4), 0 1px 2px rgba(0,0,0,0.5); } .ds-card__eyebrow { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #52525B; margin-bottom: 8px; } .ds-card__value { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 48px; font-weight: 400; color: #0ABF8A; letter-spacing: -0.025em; line-height: 1; margin-bottom: 6px; } .ds-card__sub { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 13px; color: #A1A1AA; }"
+    },
+    {
+      "name": "Input Field",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Standard text/number input. Full width with labeled context.",
+      "html": "<div class=\"ds-field\"><label class=\"ds-field__label\" for=\"ds-input-demo\">Protein target (g)</label><input class=\"ds-input\" id=\"ds-input-demo\" type=\"number\" placeholder=\"e.g. 150\" /></div>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 6px; } .ds-field__label { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 12px; font-weight: 600; color: #A1A1AA; } .ds-input { background: #18181B; border: 1px solid rgba(255,255,255,0.09); border-radius: 12px; color: #FAFAFA; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 15px; padding: 12px 16px; outline: none; width: 100%; transition: border-color 0.2s ease, box-shadow 0.2s ease; box-sizing: border-box; } .ds-input::placeholder { color: #52525B; } .ds-input:focus { border-color: #0ABF8A; box-shadow: 0 0 0 3px rgba(10,191,138,0.10); }"
+    },
+    {
+      "name": "Score Badge",
+      "kind": "chip",
+      "refersTo": "chip-score",
+      "description": "Score label below the ScoreGauge arc. Color driven by scoreColor() — one of four discrete states.",
+      "html": "<div style=\"display:flex;gap:8px;flex-wrap:wrap;\"><span class=\"ds-score-badge ds-score-badge--excellent\">Excellent</span><span class=\"ds-score-badge ds-score-badge--good\">Good</span><span class=\"ds-score-badge ds-score-badge--fair\">Fair</span><span class=\"ds-score-badge ds-score-badge--deficit\">Needs Work</span></div>",
+      "css": ".ds-score-badge { display: inline-block; border-radius: 9999px; padding: 5px 16px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; } .ds-score-badge--excellent { background: rgba(34,197,94,0.08); border: 1px solid rgba(34,197,94,0.21); color: #22C55E; } .ds-score-badge--good { background: rgba(132,204,22,0.08); border: 1px solid rgba(132,204,22,0.21); color: #84CC16; } .ds-score-badge--fair { background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.21); color: #F59E0B; } .ds-score-badge--deficit { background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.21); color: #EF4444; }"
+    },
+    {
+      "name": "Nutrient Progress Bar",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Per-nutrient progress bar. Label left, mono value right, colored fill bar below. Width = score percentage (or actual/target for Sodium).",
+      "html": "<div class=\"ds-nutrient-list\"><div class=\"ds-nutrient-bar\"><div class=\"ds-nutrient-bar__row\"><span class=\"ds-nutrient-bar__label\">Protein</span><span class=\"ds-nutrient-bar__value\">112.5/150 g</span></div><div class=\"ds-nutrient-bar__track\"><div class=\"ds-nutrient-bar__fill\" style=\"width:75%;background:#84CC16\"></div></div></div><div class=\"ds-nutrient-bar\"><div class=\"ds-nutrient-bar__row\"><span class=\"ds-nutrient-bar__label\">Vitamin C</span><span class=\"ds-nutrient-bar__value\">48/90 mg</span></div><div class=\"ds-nutrient-bar__track\"><div class=\"ds-nutrient-bar__fill\" style=\"width:53%;background:#F59E0B\"></div></div></div><div class=\"ds-nutrient-bar\"><div class=\"ds-nutrient-bar__row\"><span class=\"ds-nutrient-bar__label\">Sodium <span class=\"ds-badge-over\">Over</span></span><span class=\"ds-nutrient-bar__value\">2890/2300 mg</span></div><div class=\"ds-nutrient-bar__track\"><div class=\"ds-nutrient-bar__fill\" style=\"width:100%;background:#EF4444\"></div></div></div></div>",
+      "css": ".ds-nutrient-list { display: flex; flex-direction: column; } .ds-nutrient-bar { margin-bottom: 14px; } .ds-nutrient-bar__row { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 7px; } .ds-nutrient-bar__label { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 13px; font-weight: 500; color: #A1A1AA; display: flex; align-items: center; gap: 6px; } .ds-nutrient-bar__value { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #52525B; font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-nutrient-bar__track { background: rgba(255,255,255,0.06); border-radius: 9999px; height: 4px; overflow: hidden; } .ds-nutrient-bar__fill { height: 100%; border-radius: 9999px; } .ds-badge-over { display: inline-block; border-radius: 9999px; padding: 1px 7px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; background: rgba(239,68,68,0.10); border: 1px solid rgba(239,68,68,0.25); color: #EF4444; }"
+    },
+    {
+      "name": "Section Header",
+      "kind": "custom",
+      "refersTo": "card",
+      "description": "Eyebrow + headline pair introducing a content section. Eyebrow in label type; title in headline weight.",
+      "html": "<div class=\"ds-section-header\"><p class=\"ds-eyebrow\">Micronutrients</p><h2 class=\"ds-section-title\">Today's Vitamins &amp; Minerals</h2></div>",
+      "css": ".ds-section-header { margin-bottom: 16px; } .ds-eyebrow { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #52525B; margin-bottom: 4px; } .ds-section-title { font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 20px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.2; color: #FAFAFA; }"
+    },
+    {
+      "name": "Status Badges",
+      "kind": "chip",
+      "refersTo": "chip-score",
+      "description": "Inline metadata badges on nutrient rows. Lab = doctor-adjusted target; Over = exceeded target.",
+      "html": "<div style=\"display:flex;gap:8px;align-items:center;\"><span class=\"ds-badge-lab\">Lab</span><span class=\"ds-badge-over\">Over</span></div>",
+      "css": ".ds-badge-lab, .ds-badge-over { display: inline-block; border-radius: 9999px; padding: 1px 7px; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 9px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; } .ds-badge-lab { background: rgba(10,191,138,0.10); border: 1px solid rgba(10,191,138,0.22); color: #0ABF8A; } .ds-badge-over { background: rgba(239,68,68,0.10); border: 1px solid rgba(239,68,68,0.25); color: #EF4444; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Instrument Room",
+    "overview": "Nutri Flow is designed as a precision instrument — a space where every reading matters and clarity earns trust. The surfaces are near-black, calibrated, and still. The accent color — a single, specific emerald green — appears only where action or meaning demands it. The typography pairs an italic serif for human warmth with a geometric sans for system precision, and a monospace face for numbers that deserve to be read like data. Nothing here is decorative for decoration's sake. The craft makes the data feel trustworthy.\n\nMotion is physical and fast. Interactions have mass: cards tilt with perspective, buttons carry magnetic pull, the score arc draws with GSAP precision. This is not a smooth-scroll wellness app with floating blobs; it is a calibrated room where numbers come alive. At rest, the interface is completely still. In motion, it is exactly as fast as it needs to be and no faster.\n\nThe system explicitly rejects: generic SaaS dashboards with blue-purple gradient hero-metric cards, chart-library defaults, and gamification badges; and soft wellness aesthetics — pastel blob shapes, watercolor illustrations, gentle rounded-everything surfaces that prioritize reassurance over information.",
+    "keyCharacteristics": [
+      "Three dark surface layers build tonal depth without relying on shadows: base (#0C0C0E) → panel (#131316) → elevated (#1C1C21)",
+      "One accent color (Calibrated Emerald #0ABF8A) used with restraint — primary actions and active states only",
+      "Instrument Serif italic carries the score and hero greetings; Plus Jakarta Sans carries everything else; JetBrains Mono carries all numeric data",
+      "GSAP-driven entrance animations (scoped, not orchestrated): arc draws, counter counts, staggered card entrances at 80ms intervals",
+      "Tactile interactions: TiltCard perspective transform, MagneticButton attraction field, custom cursor with dot + ring",
+      "Score color vocabulary (4 semantic states) is the only place multiple accent colors appear simultaneously on a single screen"
+    ],
+    "rules": [
+      { "name": "The Rarity Rule", "body": "Calibrated Emerald (#0ABF8A) appears on ≤15% of any screen's ink area. It is used on primary action triggers, active indicators, and data highlights only. Never use it as a background fill for large surfaces or a decorative accent on inactive elements.", "section": "colors" },
+      { "name": "The Four-State Law", "body": "Score colors are a closed set of exactly four discrete values. Never interpolate between them, blend them as gradients, or add a fifth state. The score is always exactly one of: Deficit Red, Fair Amber, Progress Lime, Vital Green.", "section": "colors" },
+      { "name": "The Amber Split", "body": "Amber Gauge (#E8943A) is the UI warning color for labels and caution states. Fair Amber (#F59E0B) is the score color for 40–69. They are different colors for different jobs and must never be swapped.", "section": "colors" },
+      { "name": "The Italic Signal", "body": "Instrument Serif italic appears in exactly two contexts: hero display headings (greetings) and the ScoreGauge number. Never use it for body copy, labels, form fields, or buttons.", "section": "typography" },
+      { "name": "The Mono Covenant", "body": "Numeric values that carry measurement meaning — nutrient amounts, scores, percentages, dates — render in JetBrains Mono with tabular-nums. Seeing a nutrient value in Plus Jakarta Sans is a calibration failure.", "section": "typography" },
+      { "name": "The Tonal-First Rule", "body": "Before adding a box-shadow, exhaust the three surface tiers. If a panel can be distinguished from its parent by using bg-elevated instead of bg-card, no shadow is needed.", "section": "elevation" },
+      { "name": "The Glow Gate", "body": "Accent Glow shadow (rgba(10,191,138,...)) is permitted only on elements whose background is Calibrated Emerald. A neutral surface with an emerald glow is a broken gate.", "section": "elevation" },
+      { "name": "The Two-Level Cap", "body": "Never use more than two shadow values on the same element. The ghost-card pattern — 1px border AND a wide soft drop-shadow — is prohibited. Pick one: a single solid border at the accent or default border color, or a defined ambient shadow (Sm or Md). Not both as decoration.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use the three dark surface tiers (Instrument Black → Panel Surface → Elevated Layer) to communicate spatial hierarchy before adding shadows.",
+      "Do render all numeric nutrient values, scores, and measurements in JetBrains Mono with font-variant-numeric: tabular-nums.",
+      "Do use Instrument Serif italic exclusively for display-grade hero text and the ScoreGauge score number — nowhere else in the UI.",
+      "Do apply Accent Glow shadow (0 8px 32px rgba(10,191,138,0.22)) only to elements that are already Calibrated Emerald in background or stroke.",
+      "Do scope GSAP animations with useGSAP() and a containerRef to prevent selector leaks across components.",
+      "Do use scoreColor() as the sole source of truth for score-driven color. Never hardcode a score color or add a fifth threshold.",
+      "Do cap card border-radius at 16px (--r-lg). The hero ScoreGauge card may use 24px (--r-xl). Nothing else should exceed 16px.",
+      "Do respect prefers-reduced-motion: all entrance animations, arc draws, and ambient orb drift must resolve to their final state instantly.",
+      "Do use the nav CTA float (-6px translateY) exclusively for the primary action button in the bottom nav."
+    ],
+    "donts": [
+      "Don't use blue-purple gradient cards, SaaS-style hero metric layouts, or gamification badge grids — the primary anti-reference from PRODUCT.md.",
+      "Don't use pastel blob shapes, watercolor illustrations, rounded-everything soft wellness aesthetics, or reassuring vagueness. Data precision is the brand.",
+      "Don't apply gradient text (background-clip: text with a gradient) to functional, semantic, or data-bearing text. Reserve it for purely decorative wordmarks only.",
+      "Don't pair a 1px border and a box-shadow with more than 8px blur on the same element at rest. Pick one.",
+      "Don't over-round. Cards cap at 16px. Inputs cap at 12px. Full-pill (9999px) is reserved for tags, badges, and the nav CTA.",
+      "Don't use glassmorphism (backdrop-filter blurs) outside of the fixed bottom navigation bar overlay.",
+      "Don't apply decorative motion to page-load sequences. The preloader is the one exception; it fires once per session and is not a template for other screens.",
+      "Don't use Instrument Serif outside of display headings and the ScoreGauge number.",
+      "Don't use Amber Gauge (#E8943A) and Fair Amber (#F59E0B) interchangeably — they are different colors for different semantic jobs."
+    ]
+  }
+}
